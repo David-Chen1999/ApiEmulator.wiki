@@ -13,7 +13,7 @@ generate interface implementation for Server side and client side. （自动生�
 
 
 
-#[video tutorial 在线视频教程](http://2wintech.oss-cn-qingdao.aliyuncs.com/%E6%8E%A5%E5%8F%A3%E5%B7%A5%E5%85%B7%E6%95%99%E7%A8%8B.mp4)
+[video tutorial 在线视频教程](http://2wintech.oss-cn-qingdao.aliyuncs.com/%E6%8E%A5%E5%8F%A3%E5%B7%A5%E5%85%B7%E6%95%99%E7%A8%8B.mp4)
 
-#[online service for free（免费服务）](https://2wintech.cn/gen)
+[online service for free（免费服务）](https://2wintech.cn/gen)
 
