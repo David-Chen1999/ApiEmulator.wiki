@@ -8,5 +8,10 @@ List,add,edit and delete interfaces (新增、删除、编辑、列表接口。�
 
 The interfaces can be access from web,mobile app immediately after them are defined (接口一经定义，立马就可以用，不必写一行代码)
 
-##Code generation （）
+##Code generation （代码生成）
+generate interface implementation for Server side and client side. （自动生成服务器端和客户端代码）
+
+online service for free（免费服务）
+
+[在线教程](http://2wintech.oss-cn-qingdao.aliyuncs.com/%E6%8E%A5%E5%8F%A3%E5%B7%A5%E5%85%B7%E6%95%99%E7%A8%8B.mp4)[online service](https://2wintech.cn/gen)
 
